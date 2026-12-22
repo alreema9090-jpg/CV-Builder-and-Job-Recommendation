@@ -14,3 +14,10 @@ Main Features
 Project Objective
 
 To simplify the resume creation process and help users find career opportunities that match their professional skills and qualifications.
+Live Demo
+
+Open Entelaqa Website
+
+Brand Identity
+
+See the Entelaqa Brand Identity Guide.
